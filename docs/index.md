@@ -8,5 +8,11 @@
 | [宝可梦图鉴](pokemon/index.md) | 649 只：种族值、能力值、相性、特性、合法招式池 |
 | [招式总表](moves/index.md) | 954 条：威力命中PP、追加效果、标签、谁会学 |
 | [特性总表](abilities/index.md) | 339 条：游戏内描述与持有者 |
-| [道具](items/index.md) | 一键添加可得的 763 件 |
+| [道具](items/index.md) | 一键添加可得的 713 件 |
 | [对战条款](rules.md) | 本作联机规则与禁用项 |
+
+## 版权与致谢
+
+版权归 **Nintendo、Game Freak 以及 Creatures Inc.** 所有。本站为玩家自建的对战规则与数据查询站。
+
+**致谢名单**：菇妈UC、seasons、摆烂、Chaotix、zjzj_square、兔砸博士

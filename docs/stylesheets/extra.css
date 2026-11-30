@@ -20,7 +20,8 @@
 .sbar i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,#66bb6a 0%,#fdd835 55%,#ef5350 100%)}
 .tp{display:inline-block;color:#fff;border-radius:4px;padding:0 8px;font-size:.86em;line-height:1.6em}
 .pool{margin-top:8px}
-.md-typeset p.rl{margin:.3em 0 0 1.5em;text-indent:-1.5em}
+.md-typeset p.rl{margin:.3em 0 0 1.25em;text-indent:-1.25em}
+.md-typeset p.rl .rn{display:inline-block;min-width:1.25em}
 .md-typeset h2+p.rl{margin-top:.5em}
 .md-typeset h1{margin:0 0 .35em}
 .md-typeset h2{margin:.9em 0 .35em}
